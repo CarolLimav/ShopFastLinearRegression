@@ -1,0 +1,10 @@
+data: Data da venda (formato: YYYY-MM-DD)
+produto_id: Identificador único para cada produto
+categoria: Categoria do produto (ex: Roupas, Eletrônicos, Utensílios)
+quantidade_vendida: Quantidade de unidades vendidas nesse dia
+preco_unitario: Preço de venda por unidade do produto
+promocao: Indicador se houve promoção nesse dia (Sim/Não)
+temperatura_media: Temperatura média do dia (em graus Celsius)
+humidade_media: Umidade média do dia (em porcentagem)
+dia_da_semana: Dia da semana da data (ex: Segunda, Terça)
+feedback_cliente: Avaliação do cliente (de 1 a 5) da compra
