@@ -55,4 +55,3 @@ O resultado será um conjunto de análises, gráficos de avaliação do modelo e
 
 **Professor:** Marcelo Vera Cruz Diniz
 
-**Data:** 18 de julho de 2025
