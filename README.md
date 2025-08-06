@@ -46,9 +46,13 @@ O código deste projeto é modular e pode ser replicado. Para utilizá-lo:
 
 O resultado será um conjunto de análises, gráficos de avaliação do modelo e um relatório final com previsões e recomendações estratégicas.
 
----
+
 **Curso:** Análise e Desenvolvimento de Sistemas
+
 **Disciplina:** INF032 – Inteligência Artificial
+
 **Instituição:** IFBA – Instituto Federal da Bahia
+
 **Professor:** Marcelo Vera Cruz Diniz
+
 **Data:** 18 de julho de 2025
